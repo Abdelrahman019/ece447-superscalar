@@ -1,0 +1,15 @@
+CAUGHT In-order: drop RAW check inside the issue group | directed/mandatory: 18 ['d01_raw_back_to_back', 'd04_war', 'd05_intra_group', 'd07_mispredicts'] | random: 39 of 40
+CAUGHT In-order: drop WAW check against pending writes | directed/mandatory: 1 ['d03_waw_long_then_short'] | random: 18 of 40
+CAUGHT In-order: slot-1 partner of a mispredicted branch is not killed | directed/mandatory: 11 ['d07_mispredicts', 'd08_wrong_path', 'd11_jumps', 'd16_many_branches'] | random: 40 of 40
+CAUGHT In-order: two memory operations may pair | directed/mandatory: 16 ['d02_load_use', 'd03_waw_long_then_short', 'd04_war', 'd06_resource_conflicts'] | random: 35 of 40
+CAUGHT OoO: slot 1 ignores the new mapping of slot 0 | directed/mandatory: 18 ['d01_raw_back_to_back', 'd02_load_use', 'd04_war', 'd05_intra_group'] | random: 39 of 40
+CAUGHT OoO: old physical register freed is wrong for in-group WAW | directed/mandatory: 2 ['d13_rob_window_full', 'd14_free_list'] | random: 3 of 40
+CAUGHT OoO: RAT not restored after a misprediction | directed/mandatory: 7 ['d07_mispredicts', 'd08_wrong_path', 'd11_jumps', 'd16_many_branches'] | random: 40 of 40
+CAUGHT OoO: squashed instructions leak their physical registers | directed/mandatory: 0 [] | random: 24 of 40
+CAUGHT OoO: loads do not wait for older stores | directed/mandatory: 4 ['d02_load_use', 'd10_unknown_store_addr', 'd18_policy_mix', 'd19_stale_completion'] | random: 1 of 40
+CAUGHT OoO: store queue forwards the oldest match, not the youngest | directed/mandatory: 1 ['d09_store_to_load'] | random: 0 of 40
+CAUGHT OoO: wrong-path FP operations in the pipe are not squashed | directed/mandatory: 0 [] | random: 2 of 40
+CAUGHT OoO: two stores commit in one cycle | directed/mandatory: 2 ['m3_bubble_sort', 'm4_array_u4'] | random: 12 of 40
+CAUGHT Scalar: no load-use stall | directed/mandatory: 9 ['d02_load_use', 'd04_war', 'd08_wrong_path', 'd10_unknown_store_addr'] | random: 13 of 40
+  (caught by the FPU unit test)
+CAUGHT FPU: sticky bit lost during alignment | directed/mandatory: 0 [] | random: 0 of 40
