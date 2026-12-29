@@ -1,0 +1,15 @@
+alu.v                21/21 blocks
+decoder.v            26/27 blocks
+fpu.v                19/19 blocks
+frontend.v           10/10 blocks
+inorder_core.v       69/69 blocks
+memories.v           3/3 blocks
+mul_pipe.v           1/1 blocks
+ooo_core.v           168/171 blocks
+scalar_core.v        16/16 blocks
+total 333/337 = 98.8%
+not hit: ('decoder.v', 69, '26', 'else')
+not hit: ('ooo_core.v', 210, '22', 'if')
+not hit: ('ooo_core.v', 239, '17', 'elsif')
+not hit: ('ooo_core.v', 243, '17', 'elsif')
+functional: {'rob_full': 571, 'window_full': 604, 'no_free_preg': 2445, 'sq_full': 74, 'no_checkpoint': 32, 'store_fwd': 618, 'load_waits_store': 3232, 'squash': 1236, 'commit2': 8765}

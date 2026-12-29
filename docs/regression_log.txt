@@ -1,0 +1,31 @@
+PASS  FPU unit test, 60000 vectors
+PASS  m1_dependency              11/11 configurations
+PASS  m2_renaming                11/11 configurations
+PASS  m3_bubble_sort             11/11 configurations
+PASS  m4_array_u1                11/11 configurations
+PASS  m4_array_u2                11/11 configurations
+PASS  m4_array_u4                11/11 configurations
+PASS  x1_matmul                  11/11 configurations
+PASS  x2_renaming_stress         11/11 configurations
+PASS  d01_raw_back_to_back       11/11 configurations
+PASS  d02_load_use               11/11 configurations
+PASS  d03_waw_long_then_short    11/11 configurations
+PASS  d04_war                    11/11 configurations
+PASS  d05_intra_group            11/11 configurations
+PASS  d06_resource_conflicts     11/11 configurations
+PASS  d07_mispredicts            11/11 configurations
+PASS  d08_wrong_path             11/11 configurations
+PASS  d09_store_to_load          11/11 configurations
+PASS  d10_unknown_store_addr     11/11 configurations
+PASS  d11_jumps                  11/11 configurations
+PASS  d12_x0                     11/11 configurations
+PASS  d13_rob_window_full        11/11 configurations
+PASS  d14_free_list              11/11 configurations
+PASS  d15_store_queue_full       11/11 configurations
+PASS  d16_many_branches          11/11 configurations
+PASS  d17_fp_special             11/11 configurations
+PASS  d18_policy_mix             11/11 configurations
+PASS  d19_stale_completion       11/11 configurations
+PASS  d20_all_operations         11/11 configurations
+random: 1000 programs, 415196 golden-model instructions
+TOTAL: 11308 program runs on 11 configurations, 0 failures (verilator)
